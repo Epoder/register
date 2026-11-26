@@ -1,6 +1,3 @@
-> [!NOTE]
-> **AI-generated repository notice — personal fork.** The owner has requested an AI-use disclosure for this fork. This notice was generated with ChatGPT; existing source code and earlier contributions have not been verified as AI-generated. The original [Open Domains project](https://github.com/open-domains/register) and its contributors retain their authorship. This fork is not an official Open Domains service.
-
 <p align="center"><img src="https://raw.githubusercontent.com/open-domains/register/main/media/icon.png" height="128"></p>
 <h1 align="center">Open Domains</h1>
 
